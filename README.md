@@ -19,3 +19,13 @@ brew install --cask lin8x/tap/opendirectory
 ```
 
 It updates itself from GitHub Releases, and this tap is updated on every OpenDirectory release. The app isn't notarized by Apple yet, so the cask removes macOS's quarantine flag after installing.
+
+## OpenPacketLab
+
+Install [OpenPacketLab](https://github.com/Lin8x/OpenPacketLab) on any Mac (Apple silicon or Intel, macOS 10.15 or later):
+
+```sh
+brew install --cask lin8x/tap/openpacketlab
+```
+
+It updates itself from GitHub Releases, and this tap is updated on every OpenPacketLab release. The app isn't notarized by Apple yet, so the cask removes macOS's quarantine flag after installing. To check your download first, see [Verifying downloads](https://github.com/Lin8x/OpenPacketLab/blob/main/docs/verify.md).
