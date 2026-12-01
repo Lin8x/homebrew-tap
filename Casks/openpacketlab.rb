@@ -2,8 +2,8 @@
 # The OpenPacketLab release workflow fills in the version and SHA-256 and pushes it here on every release
 # (template: packaging/templates/homebrew/openpacketlab.rb in Lin8x/OpenPacketLab).
 cask "openpacketlab" do
-  version "0.1.1"
-  sha256 "404ba8f58c2963c8b85ad975b5cffe3fda7b765e4d5b7ce36c6b324bc03b6715"
+  version "0.1.2"
+  sha256 "56c5b5c3d4ea0a2f5cd4463ffb0745f8dfcada55ad11b215f99c2dab3dd518f7"
 
   url "https://github.com/Lin8x/OpenPacketLab/releases/download/v#{version}/OpenPacketLab-macOS.dmg"
   name "OpenPacketLab"
