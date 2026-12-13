@@ -1,14 +1,14 @@
 # Homebrew cask for FluidMessages Web on Mac, published in the Lin8x/homebrew-tap repository.
 # scripts/update-homebrew-tap fills in the version and SHA-256 and pushes it there on every release.
 cask "fluidmessages-web" do
-  version "0.71.0"
+  version "0.72.0"
 
   on_arm do
-    sha256 "a72b289fd5fc28bfe13ddba206d24ce1a9e2b5f31bed11ea3ac1d984b8ab04b4"
+    sha256 "7b4110900cae62fa46b4326e4028cba84e2e9b1d27c1ade1f11cf3bbb6024c06"
     url "https://github.com/Lin8x/FluidMessages/releases/download/v#{version}/FluidMessages-Web-#{version}-macOS.dmg"
   end
   on_intel do
-    sha256 "2038d09858195bd5061b4029c0ddba8c83af492b46a1ae3aad2cf6099b1daebf"
+    sha256 "d21ef5e9f49b52328c37e78f7f12a9ec29e57a18e8a9ff17ddea09d82f342dc7"
     url "https://github.com/Lin8x/FluidMessages/releases/download/v#{version}/FluidMessages-Web-#{version}-macOS-Intel.dmg"
   end
   name "FluidMessages Web"
